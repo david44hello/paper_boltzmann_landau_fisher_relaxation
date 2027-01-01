@@ -1,0 +1,217 @@
+version: v0.4
+project:
+  name: Fisher dissipation and weak solutions of Boltzmann and Landau equations given classical heat, Cauchy and moment estimates
+  description: >-
+    The selected results link a spherical inequality to rates of relaxation in relative Fisher information for normalized
+    three-dimensional gases of mass one, zero mean and second moment three.
+    For these normalized densities with a square-integrable weak gradient of the square root,
+    relative Fisher information equals ordinary Fisher information minus three. It vanishes at the standard Gaussian M.
+    Entropy is the integral of f log(f/M) with natural logarithm. For 0 < s < 1,
+    Theorem 3.4(c,d) represents the sine-power kernel on [-1,1) by heat kernels
+    and bounds its spherical dissipation constant. Theorem 3.5(a) gives pointwise two-sided comparison for all physical powers q > 2
+    at interior cosines. Parts (b,c) give a strict margin
+    and monotone cutoffs for physical exponents q in (2,7/3], extending the cutoff inequality
+    to even nonnegative integrable sphere densities. Theorem 4.1 gives superlinear spherical dissipation for smooth positive even data.
+    Proposition 4.3 excludes larger exponents and rules out positive gains for bounded cutoffs.
+    Theorem 4.4 lifts the angular estimate to classical Boltzmann solutions. Theorem 5.2 gives integrated
+    information inequalities on positive time strips for both equations with fixed collision parameters. The comparison also establishes the
+    Boltzmann kernel hypotheses for every physical power q > 2. Theorem 6.2 bounds relative Fisher information for smooth solutions of both equations
+    at positive times without initial Fisher control, and constructs global weak
+    solutions with instantaneous relative Fisher information and cubic norm bounds for Landau when −3 ≤ γ ≤ 0,
+    and for Boltzmann when −3 < γ ≤ 0 under two-sided power comparison of the even parts
+    and a strict certificate,
+    including physical inverse powers with 2 < q ≤ 5. Initial data for this construction
+    have finite entropy and a finite moment of order max(2,(2−γ)/s), with s = 1 for Landau. Theorem 6.4 gives polynomial rate bounds
+    for t ≥ 1 for smooth Landau solutions and on the constructed paths (strict decay at moment orders above 2−γ in the soft case) and automatic stretched decay for soft Landau potentials
+    at times t ≥ 1 with a finite initial exponential moment at a positive parameter.
+    For one normalized density with a square-integrable weak square-root gradient, Corollary 6.5
+    bounds the density difference f−M in W¹,¹ and L³ and the square-root difference √f−√M in H¹
+    in terms of two upper bounds on relative Fisher information.
+    In the automatic Landau estimate the weight coefficient is reduced from a to a/2. The exponential order is unchanged, positive and strictly below 2 for −2 ≤ γ < 0, or below (γ+4)/abs(γ+1)
+    for −3 ≤ γ < −2. Classical heat evolution,
+    classical Cauchy theories and global Landau exponential estimates are named hypotheses
+    of the corresponding theorems. The Landau inequality of Theorem 5.2 uses none of these inputs.
+  authors: [Dave Goel]
+  license: CC-BY-NC-SA-4.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.AP, math-ph]
+  msc2020: [35Q20, 82C40, 35B40]
+sources:
+- title: "Fisher Monotonicity Without a Computer and Instant Smoothing for 3D Boltzmann Gases"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25855912
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25855912
+  relationship: formalizes
+  note: "Version 2, DOI 10.5281/zenodo.25857000. Theorem numbers follow this edition."
+- title: "Sharp estimates of the spherical heat kernel"
+  authors: [Adam Nowak, Peter Sjögren, Tomasz Z. Szarek]
+  id: "arXiv:1802.09385"
+  type: paper
+  location: https://arxiv.org/abs/1802.09385
+  relationship: other
+  note: "Theorem 1 gives kernel bounds and positivity for the spherical heat kernel in area normalization. Classical smooth heat evolution, differentiation and symmetry preservation are additional hypotheses."
+- title: "The Landau equation does not blow up"
+  authors: [Nestor Guillen, Luis Silvestre]
+  id: "arXiv:2311.09420"
+  type: paper
+  location: https://arxiv.org/abs/2311.09420
+  relationship: other
+  note: "Theorem 1.2 on page 2, Sections 2 and 11 and Appendix B. LandauTheory assumes the normalized Gaussian Cauchy theory. Full strip regularity and the classical entropy inequality are separate fields."
+- title: "Classical solutions of the Boltzmann equation with irregular initial data"
+  authors: [Christopher Henderson, Stanley Snelson, Andrei Tarfulea]
+  id: "arXiv:2207.03497"
+  type: paper
+  location: https://arxiv.org/abs/2207.03497
+  relationship: other
+  note: "Local smooth theory used in BoltzmannTheory, specialized to homogeneous prepared data. See Theorems 1.1, 1.4 and 2.6 and Propositions 3.8, 4.4 and 4.8."
+- title: "Decay estimates and continuation for the non-cutoff Boltzmann equation"
+  authors: [Christopher Henderson, Stanley Snelson, Andrei Tarfulea]
+  id: "arXiv:2311.02235"
+  type: paper
+  location: https://arxiv.org/abs/2311.02235
+  relationship: other
+  note: "Theorems 1.2 and 1.3 underlie the remaining continuation alternative in BoltzmannTheory for −3 < γ < 0 and γ + 2s > −2. The small-angle power is θ^(−2−2s) with 0 < s < 1."
+- title: "Estimates for the large time behavior of the Landau equation in the Coulomb case"
+  authors: [Kleber Carrapatoso, Laurent Desvillettes, Lingbing He]
+  id: "arXiv:1510.08704"
+  type: paper
+  location: https://arxiv.org/abs/1510.08704
+  relationship: other
+  note: "Corollaries 7.1 and 8.1, restricted to normalized global solutions in CDHBounds for the automatic Landau decay estimate."
+- title: "On the monotonicity of the Fisher information for the Boltzmann equation"
+  authors: [Cyril Imbert, Luis Silvestre, Cédric Villani]
+  id: "arXiv:2409.01183"
+  type: paper
+  location: https://arxiv.org/abs/2409.01183
+  relationship: background
+  note: "Section 10 gives background for the smooth continuation argument. The estimates used to exclude a finite lifetime are proved in this development."
+related_formalizations: []
+status:
+  scope: >-
+    The comparison covers twenty targets, listed below. It excludes the local calculus and jump estimates of
+    Lemmas 3.1 and 3.3, the standalone covariance identity and coercivity of Lemma 5.1,
+    the inverse-power clock of Lemma 5.3, the quantitative Chebyshev growth estimates of
+    Proposition 4.3, the polynomial and exponential moment results of Proposition 6.1,
+    Theorem 3.4(a,b), the cross-section and ratio identities in
+    Theorem 3.5(a), the separate bound by one and clipped-kernel estimates for p > 4/3 in 3.5(b),
+    the physical specialization and η bounds of Theorem 4.4(b), the smooth physical substitutions
+    in Theorems 5.2(a) and 6.2(a), the raw bounds in Theorem 6.2(a),
+    the smooth Boltzmann case of Theorem 6.4(a),
+    the general stretched-envelope estimates, the all-orders consequences and the application of
+    Corollary 6.5 along solutions at times t ≥ 1.
+    The library treats these results, and the guide explains the time-slice application.
+    The compared theorem physical_range supplies the kernel hypotheses for all physical powers.
+    The twenty comparison goals in RegistryChallenge have proofs of the same names in the library. Here SphereAnalysis has only the heat evolution field. The comparison does not
+    establish the literature hypotheses. See the proof guide for their precise scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: [Gemini, ChatGPT]
+    tool_setup: "Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: >-
+    Kernel representatives take finite real values,
+    allowing changes on null sets. The initial sequence uses smooth corrections of the
+    conserved quantities. Its common relative entropy ceiling is the initial ceiling plus one nat.
+    The Boltzmann continuation proof starts with a local homogeneous classical alternative. The weak paths
+    on positive times are represented by L1 classes, with the initial density specified
+    separately. The weak conclusions in
+    Theorems 6.2(b) and 6.4 concern constructed solutions without a uniqueness assertion.
+    Theorems 4.4, 5.2 and 6.2(a) apply to every classical solution satisfying their hypotheses.
+    The cubic norm estimates use a valid Sobolev constant without a claim of optimality.
+    For fixed collision parameters, entropy ceiling H, moment or exponential orders and weights,
+    the creation and decay theorems quantify positive prefactors uniform in time and in the data. The statements give the rates without specifying numerical prefactors.
+    The automatic exponential envelope factor E can depend on the datum.
+    ExpEnvelope states the bound at positive times. The initial estimate is proved separately.
+review:
+  status: agent-reviewed
+  reviewers: [Claude]
+  notes: "Claude compared each Lean statement in this entry with the paper. Lean's kernel and lake comparator checked the proofs."
+alignment:
+  namespace: Fisher
+  statements:
+  - source: "Theorem 3.4(c). For 0 < s < 1, heat subordination and pointwise convergence hold for cosines in [−1,1). The truncations are smooth on the closed interval for positive cutoff and tend to infinity at the forward pole."
+    lean: Fisher.sine_mixture
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 3.4(d). For 0 < s < 1, given SphereAnalysis, the spectral bound holds for smooth, strictly positive, even sphere data. The even parts of the heat cutoffs approximate the even part of the kernel."
+    lean: Fisher.SphereAnalysis.sine_spectral_bounds
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 3.5(a). For every physical exponent p + 1 with p > 1, both the kernel and its even part satisfy the two-sided power comparison at every interior cosine. Both comparison coefficients are positive."
+    lean: Fisher.Main.physical_comparison
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 3.5(b). For 1 < p ≤ 4/3, given SphereAnalysis, the physical kernel has a strict margin. Bounded even kernels approximate its even part monotonically off the poles."
+    lean: Fisher.SphereAnalysis.physical_soft_bounds
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 3.5(c). For 1 < p ≤ 4/3, given SphereAnalysis, the unsymmetrized cutoff bounds hold for every integrable sphere density which is nonnegative and even almost everywhere, including the zero density."
+    lean: Fisher.SphereAnalysis.physical_weak
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 4.1. Assume HeatExistence, 0 < θ ≤ s < 1 and smooth positive even data on the sphere. Transfer uses a positive lower comparison of the even angular kernels. The cutoff estimate requires 0 < δ ≤ 1/2 and Fisher information divided by mass at most 4/δ."
+    lean: Fisher.Main.angular_theorem
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 4.4(a). For −3 ≤ γ ≤ 1 and a nonnegative measurable angular kernel with positive finite second moment, assume a certificate at L ≥ γ²/4. The integrated inequality holds for classical positive unit-mass solutions with LiftRegularity on intervals 0 < a ≤ c ≤ T."
+    lean: Fisher.boltzmann_lifting
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 4.4(b). Assume SphereAnalysis, −3 ≤ γ ≤ 1, 0 < θ ≤ s < 1, a measurable nonnegative angular kernel with positive finite second moment, a positive lower comparison with the even sine power and a certificate at L > γ²/4. Both bounds hold on 0 < a ≤ c ≤ T for a classical positive unit-mass solution with LiftRegularity."
+    lean: Fisher.boltzmann_lift_power
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 5.2(a). Assume SphereAnalysis and BoltzmannRange, including −3 < γ ≤ 1, 0 < s < 1, positive finite second angular moment, the positive lower comparison and strict certificate. For 0 < θ ≤ s the integrated inequality holds on 0 < u ≤ v ≤ T for a classical normalized positive solution with Schwartz strip bounds and entropy ceiling H."
+    lean: Fisher.boltzmann_ode
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 5.2(b). For −3 ≤ γ ≤ 1 and 0 < θ ≤ 1, the integrated Landau inequality holds on 0 < u ≤ v ≤ T for a classical normalized positive solution with Schwartz strip bounds and entropy ceiling H."
+    lean: Fisher.Main.landau_ode
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 6.2(a). Assume SphereAnalysis and BoltzmannRange, with −3 < γ ≤ 1, 0 < s < 1, positive finite second angular moment, positive lower comparison and strict certificate. At 0 < t ≤ T, smooth normalized positive Boltzmann solutions with Schwartz strip bounds, joint measurability, the entropy law with initial entropy at most H, almost-everywhere finite production and continuous initial moment of order max(2,(2−γ)/s) satisfy the creation estimate without initial Fisher control."
+    lean: Fisher.boltzmann_creation
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorems 6.2(a) and 6.4(a). For −3 ≤ γ ≤ 1 and entropy ceiling H, assume a normalized classical positive Landau solution with Schwartz strip bounds, the entropy law and initial continuity of each moment used. The creation bound holds for positive times through T. The polynomial estimate uses 1 ≤ t ≤ T and q ≥ max(2,2−γ), with positive decay for q > 2−γ."
+    lean: Fisher.Main.landau_smooth_rates
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorems 6.2(b) and 6.4(a). Given LandauTheory for −3 ≤ γ ≤ 0 and entropy ceiling H, normalized L log L data with finite moment at the initial order give a global evolution. It satisfies every polynomial bound for t ≥ 1 with finite initial q-moment and q ≥ max(2,2−γ). At the soft threshold the polynomial exponent is zero."
+    lean: Fisher.Main.landau_family
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorems 6.2(b) and 6.4(a). Assume SphereAnalysis and BoltzmannTheory, −3 < γ ≤ 0 and BoltzmannRange with two-sided angular power comparison at 0 < s < 1, positive finite angular second moment and strict certificate. For normalized L log L data with entropy at most H and finite moment at the initial order, one path obeys all the bounds for t ≥ 1 and q ≥ max(2,(2−γ)/s) with finite moment."
+    lean: Fisher.Main.boltzmann_family
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 6.2(b). Given SphereAnalysis and BoltzmannTheory, take the physical exponent p + 1 with 1 < p ≤ 4. Initial data are normalized L log L densities with entropy at most H and finite moment of order p + 4. The conclusion gives a global weak solution with instantaneous relative Fisher and cubic norm bounds."
+    lean: Fisher.physical_creation_weak
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorems 6.2(b) and 6.4(a,b). Given LandauTheory and CDHBounds, take −3 ≤ γ < 0, a > 0 and β > 0 with β < 2 when γ ≥ −2 or β < (γ+4)/abs(γ+1) otherwise. For normalized L log L data at the initial order with entropy ceiling H and finite initial exponential moment, one path combines the entire polynomial family and the stretched estimate with a common envelope at a/2 at positive times on the approximants."
+    lean: Fisher.Main.landau_combined
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 4.3(a). For 0 < s < 1 and θ > s, no positive uniform coefficient works even on smooth positive even tests with values in [1/2, 3/2] and finite pair forms."
+    lean: Fisher.Sharp.power_sharpness
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 4.3(b). For a bounded measurable nonnegative kernel and θ > 0, no positive uniform coefficient works on smooth positive even tests with values in [1/2, 3/2] and finite pair forms."
+    lean: Fisher.Sharp.cutoff_sharpness
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorems 3.5 and 5.2(a). Given spherical heat evolution, all physical powers p + 1 with p > 1 satisfy the full lower comparison and strict certificate in BoltzmannRange."
+    lean: Fisher.physical_range
+    module: RegistryChallenge
+    status: proved
+  - source: "Corollary 6.5. For normalized data with a square-integrable weak square-root gradient and two upper bounds on relative Fisher information, the three time-slice bounds hold with a universal positive constant."
+    lean: Fisher.Sobolev.time_slice
+    module: RegistryChallenge
+    status: proved

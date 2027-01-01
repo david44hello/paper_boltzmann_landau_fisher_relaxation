@@ -1,0 +1,32 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "Fisher.sine_mixture",
+    "Fisher.SphereAnalysis.sine_spectral_bounds",
+    "Fisher.Main.physical_comparison",
+    "Fisher.SphereAnalysis.physical_soft_bounds",
+    "Fisher.SphereAnalysis.physical_weak",
+    "Fisher.Main.angular_theorem",
+    "Fisher.boltzmann_lifting",
+    "Fisher.boltzmann_lift_power",
+    "Fisher.boltzmann_ode",
+    "Fisher.Main.landau_ode",
+    "Fisher.boltzmann_creation",
+    "Fisher.Main.landau_smooth_rates",
+    "Fisher.Main.landau_family",
+    "Fisher.Main.boltzmann_family",
+    "Fisher.physical_creation_weak",
+    "Fisher.Main.landau_combined",
+    "Fisher.Sharp.power_sharpness",
+    "Fisher.Sharp.cutoff_sharpness",
+    "Fisher.physical_range",
+    "Fisher.Sobolev.time_slice"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "definition_names": []
+}
