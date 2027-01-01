@@ -1,9 +1,9 @@
-# Fisher Monotonicity for 3D Inverse-Power Boltzmann Collisions Needs No Computer
+# Fisher Monotonicity Without a Computer and Instant Smoothing for 3D Boltzmann Gases
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2027-01-01)  
+**Version:** `v2` (2027-01-01)  
 **Permanent record:** https://mathpreprints.org/JXZWH.NQBKV  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25855913  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25857000  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25855912
 
 ## Abstract
@@ -12,9 +12,12 @@ We advance the Fisher-information theory of Imbert, Silvestre, and Villani for t
 
 ## Contents
 
-- `paper/boltzmann_landau_fisher_relaxation_v1.pdf`: the paper (v1, 44 pages).
-- `paper/boltzmann_landau_fisher_relaxation_v1.tex`: its LaTeX source.
+- `paper/boltzmann_landau_fisher_relaxation_v2.pdf`: the paper (v2, 44 pages).
+- `paper/boltzmann_landau_fisher_relaxation_v2.tex`: its LaTeX source.
+- `lean/`: placeholder folder (will hold the Lean proof of this paper when available).
 - `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 
@@ -25,7 +28,7 @@ We advance the Fisher-information theory of Imbert, Silvestre, and Villani for t
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2027-01-01 02:30:06 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2027-01-01 02:30 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_boltzmann_landau_fisher_relaxation/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2027-01-01 02:30:06 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2027-01-01 02:30 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
