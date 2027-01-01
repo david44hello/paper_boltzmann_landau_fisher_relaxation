@@ -1,0 +1,83 @@
+# Kernel axiom audit
+
+Lean reported dependencies for all 76 declarations in the claim map.
+Mathematical hypotheses are part of the theorem statements. See the scope notes in [CLAIM_MAP.tsv](CLAIM_MAP.tsv).
+
+| Lean declaration | Claim map line | Kernel axioms |
+| --- | --- | --- |
+| `Fisher.local_identity` | 2 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.local_bound` | 3 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Variation.gradient_jump` | 4 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Variation.jump_variation` | 5 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.AngularKernel.pairAdmissible` | 6 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.even_pair` | 7 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.curvature_extended` | 8 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.direct_spectrum` | 9 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.jump_poincare` | 10 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.transfer_best` | 11 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.general_best` | 12 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.spherical_eigenvalue` | 13 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Spectral.B₂_bPow` | 14 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.stieltjes_exact` | 15 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.bernstein_exact` | 16 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.short_time` | 17 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.sine_mixture` | 18 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.SphereAnalysis.sine_spectral_bounds` | 19 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Scatter.angularKernel_eq_crossSection` | 20 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Scatter.cosine_comparison` | 21 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Scatter.even_comparison` | 22 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.physical_comparison_both` | 23 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.physical_comparison` | 24 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.SphereAnalysis.physical_soft_bounds` | 25 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.SphereAnalysis.physical_other_bounds` | 26 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.SphereAnalysis.physical_weak` | 27 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.angular_theorem` | 28 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Sharp.chebyshev_bounds` | 29 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Sharp.power_sharpness` | 30 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Sharp.cutoff_sharpness` | 31 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_lifting` | 32 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_lift_real` | 33 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_lift_power` | 34 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_lift_physical` | 35 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.physical_eta` | 36 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Covariance.fisher_covariance` | 37 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Covariance.principal_decomposition` | 38 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Covariance.covariance_decomposition` | 39 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Covariance.dissipation_finite_iff` | 40 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.exact_coercivity` | 41 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_ode` | 42 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.landau_ode` | 43 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.bernoulli_extended` | 44 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_propagation` | 45 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_propagation` | 46 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_moderate_exponential` | 47 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_soft_exponential` | 48 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.BoltzmannRange.creation_raw` | 49 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_creation_raw` | 50 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_creation` | 51 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_creation` | 52 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.landau_smooth_rates` | 53 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.landau_creation_weak` | 54 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_creation_weak` | 55 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.physical_creation_weak` | 56 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.landau_family` | 57 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.boltzmann_family` | 58 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_polynomial` | 59 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.BoltzmannRange.polynomial` | 60 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.landau_rough_polynomial` | 61 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_rough_polynomial` | 62 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_rough_all_orders` | 63 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_rough_all_orders` | 64 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_stretched` | 65 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.BoltzmannRange.stretched` | 66 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.landau_rough_stretched` | 67 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.boltzmann_rough_stretched` | 68 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.landau_rough_automatic` | 69 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Main.landau_combined` | 70 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.Sobolev.time_slice` | 71 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.RoughExample.datum_no_weak_gradient` | 72 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.RoughExample.rough_all` | 73 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.RoughExample.physical` | 74 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.RoughExample.coulomb` | 75 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.sphere_facts` | 76 | `Classical.choice`, `Quot.sound`, `propext` |
+| `Fisher.LaplaceProof.identity` | 77 | `Classical.choice`, `Quot.sound`, `propext` |
